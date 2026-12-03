@@ -1,0 +1,108 @@
+2026-12-02 08:34:00,328 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:34:00,355 | INFO | Supervisor -> sales (Customer is asking for details needed for a move.)
+2026-12-02 08:34:01,456 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:34:02,172 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:34:02,174 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:34:02,175 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:34:32,176 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:34:32,184 | INFO | Supervisor -> sales (Customer requests a move, needs sales assistance.)
+2026-12-02 08:34:33,478 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:34:34,531 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 08:36:18,064 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:36:18,085 | INFO | Supervisor -> sales (Customer is requesting a move and needs a quotation.)
+2026-12-02 08:36:19,018 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:36:19,496 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:36:19,498 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:36:19,499 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:37:38,654 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:37:38,656 | INFO | Supervisor -> FINISH (No actionable request from user.)
+2026-12-02 08:37:56,512 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:37:56,514 | INFO | Supervisor -> FINISH (No actionable request from user)
+2026-12-02 08:37:57,830 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:37:57,832 | INFO | Supervisor -> sales (User provided contact info, likely wants to inquire about booking or services.)
+2026-12-02 08:37:59,546 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:38:00,569 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-12-02 08:42:38,667 | INFO | Retrying request to /openai/v1/chat/completions in 0.389905 seconds
+2026-12-02 08:42:52,958 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:42:52,987 | INFO | Supervisor -> sales (Customer inquiry, no booking yet)
+2026-12-02 08:42:52,989 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:42:52,991 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:42:53,875 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:42:53,877 | INFO | Supervisor -> sales (Customer provided contact info, likely wants a quote or booking.)
+2026-12-02 08:42:53,879 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:42:53,880 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:42:54,720 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:42:54,722 | INFO | Supervisor -> sales (Customer is requesting a pickup location, indicating a move inquiry.)
+2026-12-02 08:42:54,723 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:42:54,724 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:42:55,524 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:42:55,526 | INFO | Supervisor -> sales (Customer provided drop location, likely wants to book a move.)
+2026-12-02 08:42:55,528 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:42:55,529 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:42:56,006 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:42:56,367 | INFO | Supervisor -> sales (Customer provides moving date, indicating a booking request.)
+2026-12-02 08:42:56,368 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:42:56,370 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:42:57,235 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:42:57,237 | INFO | Supervisor -> sales (Customer provided home size, indicating a request for a quotation or booking.)
+2026-12-02 08:42:57,239 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:42:57,240 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 08:43:27,957 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 08:43:27,960 | INFO | Supervisor -> sales (Customer lists items, likely requesting a quote or booking.)
+2026-12-02 08:43:27,961 | INFO | Sales agent completed. Booking collected: False
+2026-12-02 08:43:27,962 | INFO | Supervisor -> FINISH (Customer enquiry answered)
+2026-12-02 23:10:52,601 | INFO | Supervisor selected: sales
+2026-12-02 23:10:52,604 | INFO | Sales agent completed.
+2026-12-02 23:11:02,745 | INFO | Supervisor selected: sales
+2026-12-02 23:11:02,745 | INFO | Sales agent completed.
+2026-12-02 23:11:16,688 | INFO | Supervisor selected: sales
+2026-12-02 23:11:16,689 | INFO | Sales agent completed.
+2026-12-02 23:11:31,486 | INFO | Supervisor selected: sales
+2026-12-02 23:11:31,487 | INFO | Sales agent completed.
+2026-12-02 23:11:40,988 | INFO | Supervisor selected: sales
+2026-12-02 23:11:40,989 | INFO | Sales agent completed.
+2026-12-02 23:11:50,457 | INFO | Supervisor selected: sales
+2026-12-02 23:11:50,458 | INFO | Sales agent completed.
+2026-12-02 23:11:58,908 | INFO | Supervisor selected: sales
+2026-12-02 23:11:58,909 | INFO | Sales agent completed.
+2026-12-02 23:12:08,540 | INFO | Supervisor selected: sales
+2026-12-02 23:12:08,540 | INFO | Sales agent completed.
+2026-12-02 23:12:16,333 | INFO | Owner approval: True
+2026-12-02 23:12:16,337 | INFO | Approved booking saved.
+2026-12-02 23:13:49,648 | INFO | Supervisor selected: marketing
+2026-12-02 23:13:51,080 | INFO | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 23:13:51,098 | INFO | Marketing draft created.
+2026-12-02 23:14:27,141 | INFO | Supervisor selected: sales
+2026-12-02 23:14:27,143 | INFO | Sales agent completed.
+2026-12-02 23:14:55,752 | INFO | Supervisor selected: sales
+2026-12-02 23:14:55,753 | INFO | Sales agent completed.
+2026-12-02 23:14:55,759 | INFO | Supervisor selected: sales
+2026-12-02 23:14:55,760 | INFO | Sales agent completed.
+2026-12-02 23:14:55,764 | INFO | Supervisor selected: sales
+2026-12-02 23:14:55,765 | INFO | Sales agent completed.
+2026-12-02 23:14:55,770 | INFO | Supervisor selected: sales
+2026-12-02 23:14:55,771 | INFO | Sales agent completed.
+2026-12-02 23:14:55,776 | INFO | Supervisor selected: sales
+2026-12-02 23:14:55,777 | INFO | Sales agent completed.
+2026-12-02 23:14:55,781 | INFO | Supervisor selected: sales
+2026-12-02 23:14:55,782 | INFO | Sales agent completed.
+2026-12-02 23:15:11,352 | INFO | Supervisor selected: sales
+2026-12-02 23:15:11,353 | INFO | Sales agent completed.
+2026-12-02 23:15:14,351 | INFO | Owner approval: True
+2026-12-02 23:15:14,352 | INFO | Approved booking saved.
+2026-12-02 23:15:54,565 | INFO | Supervisor selected: sales
+2026-12-02 23:15:54,568 | INFO | Sales agent completed.
+2026-12-02 23:15:54,578 | INFO | Supervisor selected: sales
+2026-12-02 23:15:54,580 | INFO | Sales agent completed.
+2026-12-02 23:15:54,585 | INFO | Supervisor selected: sales
+2026-12-02 23:15:54,587 | INFO | Sales agent completed.
+2026-12-02 23:15:54,594 | INFO | Supervisor selected: sales
+2026-12-02 23:15:54,596 | INFO | Sales agent completed.
+2026-12-02 23:15:54,604 | INFO | Supervisor selected: sales
+2026-12-02 23:15:54,606 | INFO | Sales agent completed.
+2026-12-02 23:15:54,612 | INFO | Supervisor selected: sales
+2026-12-02 23:15:54,614 | INFO | Sales agent completed.
+2026-12-02 23:15:57,026 | INFO | Supervisor selected: sales
+2026-12-02 23:15:57,027 | INFO | Sales agent completed.
+2026-12-02 23:15:58,525 | INFO | Owner approval: False
+2026-12-02 23:15:58,526 | INFO | Owner declined the booking.
