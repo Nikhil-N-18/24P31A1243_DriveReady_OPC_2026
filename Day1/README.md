@@ -19,5 +19,5 @@ Introduction to Artificial Intelligence and Large Language Models (LLMs).
 ## Notebook
 `agenticAI_Day1.ipynb`
 
-## Learning Outcome
+## Learning Outcome 
 Learned the fundamentals of AI and how to interact with an LLM using Python.
